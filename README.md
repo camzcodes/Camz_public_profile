@@ -19,7 +19,7 @@ I build digital experiences through code, design and curiosity.
 </td>
 <td valign="middle" align="right" width="28%">
 
-<img src="assets/anime-avatar.gif" alt="Animated neon anime avatar" width="150" />
+<img src="assets/anime-avatar.svg" alt="Animated neon anime avatar" width="150" />
 
 </td>
 </tr>
