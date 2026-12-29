@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="320" viewBox="0 0 1400 320">
+<defs><linearGradient id="g" x1="0" x2="1"><stop stop-color="#a855f7"/><stop offset=".52" stop-color="#d946ef"/><stop offset="1" stop-color="#f72585"/></linearGradient><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#a855f7" stroke-opacity=".22"/></pattern></defs>
+<rect width="1400" height="320" rx="18" fill="#0b0811"/><rect width="1400" height="320" rx="18" fill="url(#grid)"/>
+<path d="M0 245L220 0M1180 320L1400 110" stroke="#f72585" stroke-width="5" opacity=".45"/>
+<g fill="none" stroke="url(#g)" stroke-width="3" opacity=".8"><path d="M60 65h170v-24h-170zM1170 260h170v24h-170z"/></g>
+<g text-anchor="middle"><text x="700" y="145" font-family="Arial Black,Arial,sans-serif" font-size="92" font-weight="900" letter-spacing="8" fill="url(#g)">CAMZCODES</text><text x="700" y="202" font-family="Arial,sans-serif" font-size="27" font-weight="700" letter-spacing="5" fill="#f4e8ff">FULL STACK DEVELOPER / GRAPHIC DESIGNER</text><text x="700" y="258" font-family="monospace" font-size="20" letter-spacing="8" fill="#f72585">CODE • DESIGN • CREATE</text></g>
+<g fill="#f72585"><circle cx="100" cy="110" r="5"/><circle cx="1280" cy="205" r="5"/><circle cx="1150" cy="70" r="3"/></g>
+<g fill="#a855f7"><path d="M310 40l7 18 18 7-18 7-7 18-7-18-18-7 18-7z"/></g></svg>
