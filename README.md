@@ -71,9 +71,9 @@ My website and developer portfolio.
 </td>
 <td width="50%" valign="top">
 
-**[sassy-lens-ai](https://github.com/camzcodes/sassy-lens-ai)**
+**[Explore all repositories](https://github.com/camzcodes?tab=repositories)**
 
-An AI project.
+Browse my other coding projects and experiments.
 
 </td>
 </tr>
@@ -87,9 +87,9 @@ My pink and purple GitHub profile design.
 </td>
 <td width="50%" valign="top">
 
-**[Explore all repositories](https://github.com/camzcodes?tab=repositories)**
+**More coming soon**
 
-More projects and experiments.
+New web development and design projects.
 
 </td>
 </tr>
